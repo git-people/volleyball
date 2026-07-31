@@ -1,0 +1,22 @@
+{
+  "name": "배구 전술판",
+  "short_name": "배구전술",
+  "description": "배구 경기 전술판 및 스코어 관리 앱",
+  "start_url": "/volleyball/volleyball-tactics.html",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#0c1410",
+  "theme_color": "#111a14",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/microsoft/pwabuilder-lib/master/lib/platform/web/assets/icons/icon_192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://raw.githubusercontent.com/microsoft/pwabuilder-lib/master/lib/platform/web/assets/icons/icon_512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
